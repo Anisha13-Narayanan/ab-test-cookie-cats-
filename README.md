@@ -1,6 +1,5 @@
 # Cookie Cats A/B Test Analysis (Excel)
 
-![Dashboard](screenshots/dashboard.png)
 
 ## Problem
 A mobile game tested moving a progression gate from level 30 to level 40. Half of the players saw each version. The question: should the team move the gate, keep it, or collect more data?
