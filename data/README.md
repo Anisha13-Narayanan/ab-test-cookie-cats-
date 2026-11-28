@@ -2,7 +2,7 @@
 
 The dataset is not stored in this repository.
 
-- **Source:** Kaggle, "Rounds and Retention" (matinmahmoudi/rounds-and-retention): https://www.kaggle.com/datasets/matinmahmoudi/rounds-and-retention
+- **Source:Kaggle dataset "Mobile Games: A/B Testing" (Cookie Cats), which states it comes from a DataCamp project (https://www.datacamp.com/projects/184).
 - **File used:** `cookie_cats.csv` (90,189 rows)
 - **Columns:** `userid`, `version` (gate_30 / gate_40), `sum_gamerounds`, `retention_1`, `retention_7`
 - **License:** add the license shown on the Kaggle page here.
