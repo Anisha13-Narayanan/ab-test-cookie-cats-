@@ -5,8 +5,8 @@
 A mobile game tested moving a progression gate from level 30 to level 40. Half of the players saw each version. The question: should the team move the gate, keep it, or collect more data?
 
 ## Data source and license
-- Kaggle dataset "Rounds and Retention" (matinmahmoudi/rounds-and-retention), which is a copy of the Cookie Cats A/B data originally released through DataCamp.
-- **License: add the license shown on the Kaggle page here before publishing.** Do not commit the full dataset unless the license allows it; link to the Kaggle page instead.
+-Kaggle dataset "Mobile Games: A/B Testing" (Cookie Cats), which states it comes from a DataCamp project (https://www.datacamp.com/projects/184).
+- **License:** shown as "Unknown" on the Kaggle dataset page. The dataset is not included in this repository; download it from the link above.
 - 90,189 players, columns: `userid`, `version` (gate_30 / gate_40), `sum_gamerounds`, `retention_1`, `retention_7`.
 - The source does not state whether the data is real or synthetic. Findings below describe this dataset only.
 
