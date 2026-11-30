@@ -1,0 +1,27 @@
+Rows: 90,189 | gate_30: 44,700 | gate_40: 45,489 | nulls: 0 | duplicate userid: 0
+
+Check                                      Excel      Python  Result
+----------------------------------------------------------------------
+SRM chi-square p                        0.008608    0.008608  PASS
+7-day: gate_30 rate                     0.190201    0.190201  PASS
+7-day: gate_40 rate                     0.182000    0.182000  PASS
+7-day: difference                       0.008201    0.008201  PASS
+7-day: z                                3.164359    3.164359  PASS
+7-day: p-value                          0.001554    0.001554  PASS
+7-day: 95% CI lower                     0.003121    0.003121  PASS
+7-day: 95% CI upper                     0.013282    0.013282  PASS
+1-day: difference                       0.005905    0.005905  PASS
+1-day: z                                1.784086    1.784086  PASS
+1-day: p-value                          0.074410    0.074410  PASS
+1-day: 95% CI lower                    -0.000582   -0.000582  PASS
+1-day: 95% CI upper                     0.012392    0.012392  PASS
+Rounds Welch p (all)                    0.375924    0.375924  PASS
+Rounds Welch p (no outlier)             0.949469    0.949469  PASS
+7-day: smallest detectable diff         0.007261    0.007261  PASS
+7-day: power at observed diff           0.885782    0.885782  PASS
+1-day: smallest detectable diff         0.009273    0.009273  PASS
+1-day: power at observed diff           0.430000    0.430195  PASS
+----------------------------------------------------------------------
+ALL CHECKS PASSED
+
+Extra context: median rounds gate_30 = 17, gate_40 = 16; max rounds = 49,854
